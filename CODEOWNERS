@@ -1,0 +1,14 @@
+# Code Owners
+
+# Protected zones require engineering approval
+/core/ @engineering-team
+/convex/system.ts @engineering-team
+/app/api/auth/ @engineering-team
+/core/config/env.ts @engineering-team
+
+# Safe zones - designers can modify freely
+/features/ @designers @engineering-team
+/components/ @designers @engineering-team
+/learning/ @designers
+/playgrounds/ @designers
+
