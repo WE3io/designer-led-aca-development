@@ -15,7 +15,7 @@ This guide helps you choose and use the right AI Coding Assistant (ACA) for diff
 - Good at following established patterns
 
 **How to Use**:
-- Reference `docs/prompt-patterns-cursor.md` for prompt templates
+- Reference `learning/checklists/prompt-patterns-cursor.md` for prompt templates
 - Use `// ACA-TASK:` comments to guide Cursor
 - Leverage the consistent file structure
 
@@ -30,7 +30,7 @@ This guide helps you choose and use the right AI Coding Assistant (ACA) for diff
 **How to Use**:
 - Reference `docs/03-stack-reference.md` for architecture context
 - Use domain READMEs in `features/<domain>/README.md`
-- Provide prompt templates from `docs/prompt-patterns-claude.md`
+- Provide prompt templates from `learning/checklists/prompt-patterns-claude.md`
 
 ### GitHub Copilot
 **Best for**: Inline completions, repetitive code, quick snippets
@@ -90,5 +90,5 @@ This guide helps you choose and use the right AI Coding Assistant (ACA) for diff
 
 ## Prompt Templates
 
-See `learning/checklists/prompt-patterns-cursor.md` and `prompt-patterns-claude.md` for specific prompt templates.
+See `learning/checklists/prompt-patterns-cursor.md` and `learning/checklists/prompt-patterns-claude.md` for specific prompt templates.
 
